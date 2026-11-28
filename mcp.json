@@ -3,8 +3,7 @@
   "mcpServers": {
     "nexsus": {
       "type": "streamable-http",
-      "url": "https://app.nexsus.com.au/mcp",
-      "auth": "oauth"
+      "url": "https://app.nexsus.com.au/mcp"
     }
   }
 }
