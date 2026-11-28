@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nexsus",
+  "version": "0.1.0",
+  "description": "Connect Hermes to a Nexsus workspace through the Nexsus OAuth 2.1 MCP server.",
+  "author": {
+    "name": "Nexsus",
+    "url": "https://www.nexsus.com.au"
+  },
+  "homepage": "https://www.nexsus.com.au/docs/nexsus-getting-started/1c-connect-another-assistant.html",
+  "repository": "https://github.com/dbnexsus/nexsus-hermes-plugin",
+  "keywords": ["nexsus", "mcp", "workspace", "memory"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "nexsus": {
+          "trust": "untrusted",
+          "tools": {
+            "include": ["nexsus_query", "nexsus_reference"],
+            "resources": false,
+            "prompts": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "nexsus": {
+      "type": "streamable-http",
+      "url": "https://app.nexsus.com.au/mcp",
+      "auth": "oauth"
+    }
+  }
+}
