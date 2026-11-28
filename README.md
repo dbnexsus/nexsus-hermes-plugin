@@ -10,7 +10,11 @@ Connect [Hermes Agent](https://hermes-agent.nousresearch.com/) to a Nexsus works
 - **Additional wrappers:** MCP resource and prompt wrappers are disabled.
 - **Write safety:** the server is marked `untrusted`. If a user later enables a write-capable Nexsus tool, Hermes requires approval for each call unless approval prompts have been disabled. Unattended runs fail closed for such calls.
 
-The package contains no credentials, client secret, API key, telemetry, executable code, or background process. It makes no network call itself; Hermes connects to the configured MCP endpoint only after the package is enabled.
+The package contains only declarative Hermes plugin metadata. It does not include,
+vendor, mirror, or publish any Nexsus V7 application, engine, or workspace
+source code. It contains no credentials, client secret, API key, telemetry,
+executable code, or background process. It makes no network call itself; Hermes
+connects to the configured MCP endpoint only after the package is enabled.
 
 ## Install
 
